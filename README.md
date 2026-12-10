@@ -44,7 +44,7 @@ Then choose `1` in the menu to start the server.
 
 Test it in a browser or with curl:
 
-```
+```bash
 curl http://127.0.0.1:8888/battery_raw
 ```
 
