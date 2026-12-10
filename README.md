@@ -34,9 +34,10 @@ pip install flask psutil
 ## Usage
 
 ```
-python battery_server.py
-python battery_server.py -p 9000
-python battery_server.py -n "Wi-Fi" -v
+python3 .\battery_server.py
+python3  .\battery_server.py -p 9000
+python3 .\battery_server.py -n "Wi-Fi" -v
+python3 .\battery_server.py -v
 ```
 
 Then choose `1` in the menu to start the server.
@@ -49,7 +50,7 @@ curl http://127.0.0.1:8888/battery_raw
 
 ## Stormworks usage
 
-Stormworks addon Lua can only send HTTP requests to `localhost`. If Stormworks runs on the same computer as this server, use `127.0.0.1` and the port you chose.
+If Stormworks runs on the same computer as this server, use `127.0.0.1` and the port you chose.
 
 ## Notes
 
