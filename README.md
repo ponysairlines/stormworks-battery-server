@@ -1,4 +1,4 @@
-# Battery Server
+4# Battery Server
 
 Lightweight Python HTTP server that exposes this computer's battery percentage as plain text. Built for polling from Stormworks: Build and Rescue Lua scripts to drive in-game vehicle displays.
 
@@ -56,3 +56,5 @@ Stormworks addon Lua can only send HTTP requests to `localhost`. If Stormworks r
 - This is a development-server setup (Flask's built-in server). It's intended for a private home network, not public deployment.
 - Because the server listens on all interfaces, other devices on the same network can read the battery level. Use `host="127.0.0.1"` on untrusted networks.
 - The Windows-specific features (`Get-NetAdapter`, `netsh`) are skipped on other operating systems.
+
+MIT License Copyright (c) 2026 ponysairlines
