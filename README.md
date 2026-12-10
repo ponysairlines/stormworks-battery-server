@@ -1,6 +1,6 @@
 4# Battery Server
 
-Lightweight Python HTTP server that exposes this computer's battery percentage as plain text. Built for polling from Stormworks: Build and Rescue Lua scripts to drive in-game vehicle displays.
+Lightweight Python HTTP server that exposes this computer's battery percentage as plain text on port ```8888``` which can be changed. Built for polling from Stormworks: Build and Rescue Lua scripts to drive in-game vehicle displays.
 
 ## Features
 
