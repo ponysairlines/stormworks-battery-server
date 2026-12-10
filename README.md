@@ -33,7 +33,7 @@ pip install flask psutil
 
 ## Usage
 
-```
+sh```
 python3 .\battery_server.py
 python3  .\battery_server.py -p 9000
 python3 .\battery_server.py -n "Wi-Fi" -v
